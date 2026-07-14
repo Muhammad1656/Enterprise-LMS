@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | EduVerse</title>
+    <meta name="description" content="Read the latest articles on web development, data science, career tips and more from the EduVerse blog.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar navbar--inner" id="navbar">
+        <div class="container navbar__container">
+            <a href="index.html" class="navbar__logo">
+                <i class="fas fa-graduation-cap"></i> EduVerse
+            </a>
+            <nav class="navbar__menu" id="navMenu">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a href="index.html" class="navbar__link">Home</a></li>
+                    <li class="navbar__item"><a href="courses.html" class="navbar__link">Courses</a></li>
+                    <li class="navbar__item"><a href="about.html" class="navbar__link">About</a></li>
+                    <li class="navbar__item"><a href="blog.html" class="navbar__link navbar__link--active">Blog</a></li>
+                    <li class="navbar__item"><a href="contact.html" class="navbar__link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="navbar__actions">
+                <button class="navbar__theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="login.html" class="btn btn--outline btn--sm">Log In</a>
+                <a href="signup.html" class="btn btn--primary btn--sm">Sign Up</a>
+                <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="page-banner__title">Our Blog</h1>
+            <nav class="page-banner__breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Blog</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Main Blog Content -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-layout">
+                <!-- Main Content -->
+                <div>
+                    <!-- Featured Post -->
+                    <div class="blog-card blog-card--featured reveal">
+                        <div class="blog-card__image-wrapper">
+                            <img class="blog-card__image" src="https://picsum.photos/seed/blog-featured/800/500" alt="Web development skills">
+                        </div>
+                        <div class="blog-card__body">
+                            <span class="blog-card__category">Technology</span>
+                            <h3 class="blog-card__title">
+                                <a href="#">10 Essential Skills Every Web Developer Needs in 2024</a>
+                            </h3>
+                            <p class="blog-card__excerpt">The web development landscape is constantly evolving. Stay ahead of the curve by mastering these essential skills that employers are looking for in 2024 and beyond. From modern JavaScript frameworks to cloud deployment, we cover everything you need to know.</p>
+                            <div class="blog-card__meta">
+                                <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=1" alt="Sarah Johnson">
+                                <span class="blog-card__author-name">Sarah Johnson</span>
+                                <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Nov 15, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Grid -->
+                    <div class="grid grid--3">
+                        <!-- Blog Card 1 -->
+                        <div class="blog-card reveal">
+                            <div class="blog-card__image-wrapper">
+                                <img class="blog-card__image" src="https://picsum.photos/seed/blog1/600/400" alt="AI & Education">
+                            </div>
+                            <div class="blog-card__body">
+                                <span class="blog-card__category">AI &amp; Education</span>
+                                <h3 class="blog-card__title">
+                                    <a href="#">The Future of AI in Education: Transforming How We Learn</a>
+                                </h3>
+                                <p class="blog-card__excerpt">Artificial intelligence is revolutionizing education. Discover how AI-powered tools are personalizing learning experiences and making education more accessible.</p>
+                                <div class="blog-card__meta">
+                                    <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=7" alt="David Kim">
+                                    <span class="blog-card__author-name">David Kim</span>
+                                    <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Nov 12, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Blog Card 2 -->
+                        <div class="blog-card reveal">
+                            <div class="blog-card__image-wrapper">
+                                <img class="blog-card__image" src="https://picsum.photos/seed/blog2/600/400" alt="Career">
+                            </div>
+                            <div class="blog-card__body">
+                                <span class="blog-card__category">Career</span>
+                                <h3 class="blog-card__title">
+                                    <a href="#">How to Build a Successful Career in UX Design</a>
+                                </h3>
+                                <p class="blog-card__excerpt">UX design is one of the fastest-growing fields in tech. Learn the skills, tools, and strategies you need to break into this exciting career.</p>
+                                <div class="blog-card__meta">
+                                    <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=5" alt="Emily Rodriguez">
+                                    <span class="blog-card__author-name">Emily Rodriguez</span>
+                                    <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Nov 10, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Blog Card 3 -->
+                        <div class="blog-card reveal">
+                            <div class="blog-card__image-wrapper">
+                                <img class="blog-card__image" src="https://picsum.photos/seed/blog3/600/400" alt="Education">
+                            </div>
+                            <div class="blog-card__body">
+                                <span class="blog-card__category">Education</span>
+                                <h3 class="blog-card__title">
+                                    <a href="#">Mastering Remote Learning: Tips and Strategies for Success</a>
+                                </h3>
+                                <p class="blog-card__excerpt">Remote learning requires discipline and the right approach. Here are proven strategies to stay motivated and get the most out of your online courses.</p>
+                                <div class="blog-card__meta">
+                                    <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=3" alt="Michael Chen">
+                                    <span class="blog-card__author-name">Michael Chen</span>
+                                    <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Nov 8, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Blog Card 4 -->
+                        <div class="blog-card reveal">
+                            <div class="blog-card__image-wrapper">
+                                <img class="blog-card__image" src="https://picsum.photos/seed/blog4/600/400" alt="Technology">
+                            </div>
+                            <div class="blog-card__body">
+                                <span class="blog-card__category">Technology</span>
+                                <h3 class="blog-card__title">
+                                    <a href="#">The Rise of No-Code Development Platforms</a>
+                                </h3>
+                                <p class="blog-card__excerpt">No-code platforms are democratizing software development. Explore how these tools are enabling non-developers to build powerful applications.</p>
+                                <div class="blog-card__meta">
+                                    <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=11" alt="Alex Rivera">
+                                    <span class="blog-card__author-name">Alex Rivera</span>
+                                    <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Nov 5, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Blog Card 5 -->
+                        <div class="blog-card reveal">
+                            <div class="blog-card__image-wrapper">
+                                <img class="blog-card__image" src="https://picsum.photos/seed/blog5/600/400" alt="Data Science">
+                            </div>
+                            <div class="blog-card__body">
+                                <span class="blog-card__category">Data Science</span>
+                                <h3 class="blog-card__title">
+                                    <a href="#">Data-Driven Decision Making for Beginners</a>
+                                </h3>
+                                <p class="blog-card__excerpt">Learn how to leverage data analytics to make informed decisions in business. A beginner-friendly guide to understanding and using data effectively.</p>
+                                <div class="blog-card__meta">
+                                    <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=13" alt="Dr. Priya Patel">
+                                    <span class="blog-card__author-name">Dr. Priya Patel</span>
+                                    <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Nov 2, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Blog Card 6 -->
+                        <div class="blog-card reveal">
+                            <div class="blog-card__image-wrapper">
+                                <img class="blog-card__image" src="https://picsum.photos/seed/blog6/600/400" alt="Career">
+                            </div>
+                            <div class="blog-card__body">
+                                <span class="blog-card__category">Career</span>
+                                <h3 class="blog-card__title">
+                                    <a href="#">Top 10 In-Demand Tech Skills for 2025</a>
+                                </h3>
+                                <p class="blog-card__excerpt">Stay ahead of the job market by learning the most sought-after tech skills. From cloud computing to cybersecurity, discover what employers want.</p>
+                                <div class="blog-card__meta">
+                                    <img class="blog-card__author-avatar" src="https://i.pravatar.cc/100?img=1" alt="Sarah Johnson">
+                                    <span class="blog-card__author-name">Sarah Johnson</span>
+                                    <span class="blog-card__date"><i class="fas fa-calendar-alt"></i> Oct 30, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Search Widget -->
+                    <div class="blog-sidebar__widget">
+                        <h3 class="blog-sidebar__title">Search</h3>
+                        <div class="filter-sidebar__search">
+                            <i class="filter-sidebar__search-icon fas fa-search"></i>
+                            <input class="filter-sidebar__search-input" type="text" placeholder="Search articles...">
+                        </div>
+                    </div>
+
+                    <!-- Categories Widget -->
+                    <div class="blog-sidebar__widget">
+                        <h3 class="blog-sidebar__title">Categories</h3>
+                        <ul class="blog-sidebar__categories">
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>Technology</span>
+                                    <span class="blog-sidebar__category-count">24</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>Career</span>
+                                    <span class="blog-sidebar__category-count">18</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>Education</span>
+                                    <span class="blog-sidebar__category-count">15</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>AI &amp; ML</span>
+                                    <span class="blog-sidebar__category-count">12</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>Data Science</span>
+                                    <span class="blog-sidebar__category-count">9</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>Design</span>
+                                    <span class="blog-sidebar__category-count">8</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="blog-sidebar__category-link">
+                                    <span>Marketing</span>
+                                    <span class="blog-sidebar__category-count">6</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Popular Posts Widget -->
+                    <div class="blog-sidebar__widget">
+                        <h3 class="blog-sidebar__title">Popular Posts</h3>
+                        <div class="blog-sidebar__popular-post">
+                            <img class="blog-sidebar__popular-post-image" src="https://picsum.photos/seed/pop1/150/100" alt="Popular post">
+                            <div>
+                                <p class="blog-sidebar__popular-post-title">
+                                    <a href="#">10 Essential Skills Every Web Developer Needs</a>
+                                </p>
+                                <span class="blog-sidebar__popular-post-date">Nov 15, 2024</span>
+                            </div>
+                        </div>
+                        <div class="blog-sidebar__popular-post">
+                            <img class="blog-sidebar__popular-post-image" src="https://picsum.photos/seed/pop2/150/100" alt="Popular post">
+                            <div>
+                                <p class="blog-sidebar__popular-post-title">
+                                    <a href="#">The Future of AI in Education</a>
+                                </p>
+                                <span class="blog-sidebar__popular-post-date">Nov 12, 2024</span>
+                            </div>
+                        </div>
+                        <div class="blog-sidebar__popular-post">
+                            <img class="blog-sidebar__popular-post-image" src="https://picsum.photos/seed/pop3/150/100" alt="Popular post">
+                            <div>
+                                <p class="blog-sidebar__popular-post-title">
+                                    <a href="#">How to Build a Career in UX Design</a>
+                                </p>
+                                <span class="blog-sidebar__popular-post-date">Nov 10, 2024</span>
+                            </div>
+                        </div>
+                        <div class="blog-sidebar__popular-post">
+                            <img class="blog-sidebar__popular-post-image" src="https://picsum.photos/seed/pop4/150/100" alt="Popular post">
+                            <div>
+                                <p class="blog-sidebar__popular-post-title">
+                                    <a href="#">Mastering Remote Learning</a>
+                                </p>
+                                <span class="blog-sidebar__popular-post-date">Nov 8, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="blog-sidebar__widget">
+                        <h3 class="blog-sidebar__title">Tags</h3>
+                        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+                            <span class="badge badge--primary">JavaScript</span>
+                            <span class="badge badge--primary">Python</span>
+                            <span class="badge badge--primary">React</span>
+                            <span class="badge badge--primary">UX Design</span>
+                            <span class="badge badge--primary">Data Science</span>
+                            <span class="badge badge--primary">AI</span>
+                            <span class="badge badge--primary">Career Tips</span>
+                            <span class="badge badge--primary">Remote Learning</span>
+                            <span class="badge badge--primary">Web Dev</span>
+                            <span class="badge badge--primary">CSS</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter__content">
+                <h2 class="newsletter__title">Subscribe to Our Newsletter</h2>
+                <p class="newsletter__text">Get the latest updates, articles, and resources delivered straight to your inbox.</p>
+                <form class="newsletter__form">
+                    <input type="email" class="newsletter__input" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn--primary">
+                        <i class="fas fa-paper-plane"></i> Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="index.html" class="footer__logo">
+                        <i class="fas fa-graduation-cap"></i> EduVerse
+                    </a>
+                    <p class="footer__description">Empowering learners worldwide with high-quality online education. Join millions of students and start your learning journey today.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html" class="footer__link">Home</a></li>
+                        <li><a href="courses.html" class="footer__link">Courses</a></li>
+                        <li><a href="about.html" class="footer__link">About Us</a></li>
+                        <li><a href="blog.html" class="footer__link">Blog</a></li>
+                        <li><a href="contact.html" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Categories</h4>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Web Development</a></li>
+                        <li><a href="#" class="footer__link">Data Science</a></li>
+                        <li><a href="#" class="footer__link">Digital Marketing</a></li>
+                        <li><a href="#" class="footer__link">UX/UI Design</a></li>
+                        <li><a href="#" class="footer__link">Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Contact Info</h4>
+                    <ul class="footer__contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Learning Street, San Francisco, CA 94105</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@eduverse.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 EduVerse. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/components.js"></script>
+</body>
+</html>

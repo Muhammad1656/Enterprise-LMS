@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse 1,200+ online courses in web development, data science, design, marketing and more. Filter by category, level, and price on EduVerse.">
+  <title>All Courses | EduVerse - Online Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar navbar--inner" id="navbar">
+    <div class="navbar__container container">
+      <a href="index.html" class="navbar__logo">
+        <i class="fas fa-graduation-cap navbar__logo-icon"></i>
+        <span>EduVerse</span>
+      </a>
+      <nav class="navbar__menu" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li class="navbar__item"><a href="index.html" class="navbar__link">Home</a></li>
+          <li class="navbar__item"><a href="courses.html" class="navbar__link navbar__link--active">Courses</a></li>
+          <li class="navbar__item"><a href="categories.html" class="navbar__link">Categories</a></li>
+          <li class="navbar__item"><a href="about.html" class="navbar__link">About</a></li>
+          <li class="navbar__item"><a href="blog.html" class="navbar__link">Blog</a></li>
+          <li class="navbar__item"><a href="contact.html" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <button class="navbar__theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn--outline btn--sm">Log In</a>
+        <a href="register.html" class="btn btn--primary btn--sm">Sign Up</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE BANNER ==================== -->
+  <section class="page-banner">
+    <div class="page-banner__container container">
+      <h1 class="page-banner__title">All Courses</h1>
+      <div class="page-banner__breadcrumb">
+        <a href="index.html" class="page-banner__breadcrumb-link">Home</a>
+        <span class="page-banner__breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+        <span>Courses</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+    <section class="section">
+      <div class="courses-layout container">
+        
+        <!-- SIDEBAR -->
+        <aside class="courses-layout__sidebar">
+          <div class="filter-sidebar">
+            <div class="filter-sidebar__header">
+              <h3 class="filter-sidebar__header-title">Filters</h3>
+              <button class="filter-sidebar__clear" type="button">Clear All</button>
+            </div>
+
+            <!-- Search Filter -->
+            <div class="filter-sidebar__search">
+              <i class="filter-sidebar__search-icon fas fa-search"></i>
+              <input type="text" class="filter-sidebar__search-input" placeholder="Search courses..." aria-label="Search courses">
+            </div>
+
+            <!-- Category Filter -->
+            <div class="filter-sidebar__section">
+              <h4 class="filter-sidebar__title">Category</h4>
+              <div class="filter-sidebar__options">
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="web-development">
+                    Web Development
+                  </label>
+                  <span class="filter-sidebar__count">(142)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="data-science">
+                    Data Science
+                  </label>
+                  <span class="filter-sidebar__count">(98)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="design">
+                    Design
+                  </label>
+                  <span class="filter-sidebar__count">(76)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="business">
+                    Business
+                  </label>
+                  <span class="filter-sidebar__count">(120)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="marketing">
+                    Marketing
+                  </label>
+                  <span class="filter-sidebar__count">(54)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="photography">
+                    Photography
+                  </label>
+                  <span class="filter-sidebar__count">(38)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="music">
+                    Music
+                  </label>
+                  <span class="filter-sidebar__count">(32)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="category" data-filter-value="health-fitness">
+                    Health & Fitness
+                  </label>
+                  <span class="filter-sidebar__count">(48)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Level Filter -->
+            <div class="filter-sidebar__section">
+              <h4 class="filter-sidebar__title">Level</h4>
+              <div class="filter-sidebar__options">
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="level" data-filter-value="beginner">
+                    Beginner
+                  </label>
+                  <span class="filter-sidebar__count">(230)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="level" data-filter-value="intermediate">
+                    Intermediate
+                  </label>
+                  <span class="filter-sidebar__count">(185)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="level" data-filter-value="advanced">
+                    Advanced
+                  </label>
+                  <span class="filter-sidebar__count">(120)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="level" data-filter-value="all-levels">
+                    All Levels
+                  </label>
+                  <span class="filter-sidebar__count">(65)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Price Filter -->
+            <div class="filter-sidebar__section">
+              <h4 class="filter-sidebar__title">Price</h4>
+              <div class="filter-sidebar__options">
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="price" data-filter-value="free">
+                    Free
+                  </label>
+                  <span class="filter-sidebar__count">(45)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="price" data-filter-value="under-50">
+                    Under $50
+                  </label>
+                  <span class="filter-sidebar__count">(89)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="price" data-filter-value="50-100">
+                    $50 - $100
+                  </label>
+                  <span class="filter-sidebar__count">(156)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="price" data-filter-value="over-100">
+                    Over $100
+                  </label>
+                  <span class="filter-sidebar__count">(78)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rating Filter -->
+            <div class="filter-sidebar__section">
+              <h4 class="filter-sidebar__title">Rating</h4>
+              <div class="filter-sidebar__options">
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="rating" data-filter-value="4.5-above">
+                    4.5 &amp; above ★
+                  </label>
+                  <span class="filter-sidebar__count">(198)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="rating" data-filter-value="4-above">
+                    4.0 &amp; above ★
+                  </label>
+                  <span class="filter-sidebar__count">(287)</span>
+                </div>
+                <div class="filter-sidebar__option">
+                  <label class="form-check">
+                    <input type="checkbox" class="filter-sidebar__checkbox" data-filter-group="rating" data-filter-value="3.5-above">
+                    3.5 &amp; above ★
+                  </label>
+                  <span class="filter-sidebar__count">(342)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- MAIN COURSES AREA -->
+        <div class="courses-layout__main">
+          <!-- Toolbar -->
+          <div class="courses-layout__toolbar">
+            <span class="courses-layout__count">Showing 8 of 1,200 courses</span>
+            <div class="courses-layout__sort">
+              <label class="courses-layout__sort-label" for="sortSelect">Sort by:</label>
+              <select class="courses-layout__sort-select" id="sortSelect" aria-label="Sort courses">
+                <option value="default">Default</option>
+                <option value="popular">Most Popular</option>
+                <option value="rating">Highest Rated</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Courses Grid -->
+          <div class="grid grid--courses">
+            
+            <!-- Course Card 1 -->
+            <div class="course-card reveal" data-category="web-development" data-level="beginner" data-price="89.99" data-rating="4.8" data-students="15400">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course1/600/400" alt="Complete Web Development Bootcamp" class="course-card__image">
+                <span class="course-card__badge--bestseller">Bestseller</span>
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Web Development</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">Complete Web Development Bootcamp</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 15.4K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 42 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=1" alt="Sarah Johnson" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">Sarah Johnson</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.8</span>
+                  <span class="course-card__rating-count">(15,400)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$89.99</span>
+                  <span class="course-card__price--original">$199.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 2 -->
+            <div class="course-card reveal reveal--delay-1" data-category="programming" data-level="advanced" data-price="94.99" data-rating="4.9" data-students="12800">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course2/600/400" alt="Advanced JavaScript Mastery" class="course-card__image">
+                <span class="course-card__badge--hot">Hot</span>
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Programming</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">Advanced JavaScript Mastery</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 12.8K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 38 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=3" alt="Michael Chen" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">Michael Chen</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.9</span>
+                  <span class="course-card__rating-count">(12,800)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$94.99</span>
+                  <span class="course-card__price--original">$189.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 3 -->
+            <div class="course-card reveal reveal--delay-2" data-category="design" data-level="beginner" data-price="79.99" data-rating="4.7" data-students="9200">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course3/600/400" alt="UI/UX Design Fundamentals" class="course-card__image">
+                <span class="course-card__badge--new">New</span>
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Design</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">UI/UX Design Fundamentals</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 9.2K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 28 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=5" alt="Emily Rodriguez" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">Emily Rodriguez</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.7</span>
+                  <span class="course-card__rating-count">(9,200)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$79.99</span>
+                  <span class="course-card__price--original">$149.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 4 -->
+            <div class="course-card reveal reveal--delay-3" data-category="data-science" data-level="intermediate" data-price="99.99" data-rating="4.8" data-students="18500">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course4/600/400" alt="Python for Data Science" class="course-card__image">
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Data Science</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">Python for Data Science</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 18.5K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 45 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=7" alt="David Kim" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">David Kim</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.8</span>
+                  <span class="course-card__rating-count">(18,500)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$99.99</span>
+                  <span class="course-card__price--original">$249.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 5 -->
+            <div class="course-card reveal reveal--delay-4" data-category="marketing" data-level="beginner" data-price="69.99" data-rating="4.6" data-students="7800">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course5/600/400" alt="Digital Marketing Strategy" class="course-card__image">
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Marketing</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">Digital Marketing Strategy</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 7.8K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 22 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=9" alt="Lisa Thompson" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">Lisa Thompson</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.6</span>
+                  <span class="course-card__rating-count">(7,800)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$69.99</span>
+                  <span class="course-card__price--original">$139.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 6 -->
+            <div class="course-card reveal reveal--delay-5" data-category="web-development" data-level="intermediate" data-price="109.99" data-rating="4.9" data-students="11200">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course6/600/400" alt="React &amp; Node.js Full-Stack" class="course-card__image">
+                <span class="course-card__badge--bestseller">Bestseller</span>
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Web Development</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">React &amp; Node.js Full-Stack</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 11.2K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 52 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=11" alt="Alex Rivera" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">Alex Rivera</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.9</span>
+                  <span class="course-card__rating-count">(11,200)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$109.99</span>
+                  <span class="course-card__price--original">$229.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 7 -->
+            <div class="course-card reveal reveal--delay-6" data-category="ai-ml" data-level="advanced" data-price="119.99" data-rating="4.8" data-students="14600">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course7/600/400" alt="Machine Learning A-Z" class="course-card__image">
+                <span class="course-card__badge--hot">Hot</span>
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">AI &amp; ML</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">Machine Learning A-Z</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 14.6K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 58 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=13" alt="Dr. Priya Patel" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">Dr. Priya Patel</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.8</span>
+                  <span class="course-card__rating-count">(14,600)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$119.99</span>
+                  <span class="course-card__price--original">$299.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+            <!-- Course Card 8 -->
+            <div class="course-card reveal reveal--delay-7" data-category="mobile-development" data-level="intermediate" data-price="84.99" data-rating="4.7" data-students="8400">
+              <div class="course-card__image-wrapper">
+                <img src="https://picsum.photos/seed/course8/600/400" alt="Mobile App Development" class="course-card__image">
+              </div>
+              <div class="course-card__body">
+                <span class="course-card__category">Mobile Development</span>
+                <h3 class="course-card__title">
+                  <a href="course-details.html">Mobile App Development</a>
+                </h3>
+                <div class="course-card__meta">
+                  <span class="course-card__meta-item"><i class="fas fa-users"></i> 8.4K Students</span>
+                  <span class="course-card__meta-item"><i class="fas fa-clock"></i> 35 Hours</span>
+                </div>
+                <div class="course-card__instructor">
+                  <img src="https://i.pravatar.cc/100?img=15" alt="James Wilson" class="course-card__instructor-avatar">
+                  <span class="course-card__instructor-name">James Wilson</span>
+                </div>
+                <div class="course-card__rating">
+                  <div class="course-card__rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="course-card__rating-text">4.7</span>
+                  <span class="course-card__rating-count">(8,400)</span>
+                </div>
+              </div>
+              <div class="course-card__footer">
+                <div>
+                  <span class="course-card__price">$84.99</span>
+                  <span class="course-card__price--original">$179.99</span>
+                </div>
+                <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination"></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="newsletter">
+    <div class="newsletter__container container">
+      <h2 class="newsletter__title">Stay Updated with EduVerse</h2>
+      <p class="newsletter__text">Subscribe to our newsletter and get the latest courses, learning tips, and exclusive offers delivered directly to your inbox.</p>
+      <form class="newsletter__form">
+        <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email for newsletter">
+        <button type="submit" class="newsletter__btn">Subscribe <i class="fas fa-paper-plane"></i></button>
+      </form>
+      <p class="newsletter__note"><i class="fas fa-lock"></i> We respect your privacy. Unsubscribe at any time.</p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="footer__grid container">
+        <div class="footer__column">
+          <a href="index.html" class="footer__logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>EduVerse</span>
+          </a>
+          <p class="footer__about-text">Empowering learners worldwide with premium online courses taught by industry experts. Transform your career with EduVerse.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="about.html" class="footer__link">About Us</a></li>
+            <li><a href="courses.html" class="footer__link">Courses</a></li>
+            <li><a href="categories.html" class="footer__link">Categories</a></li>
+            <li><a href="blog.html" class="footer__link">Blog</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Categories</h3>
+          <ul class="footer__links">
+            <li><a href="courses.html" class="footer__link">Web Development</a></li>
+            <li><a href="courses.html" class="footer__link">Data Science</a></li>
+            <li><a href="courses.html" class="footer__link">Design</a></li>
+            <li><a href="courses.html" class="footer__link">Marketing</a></li>
+            <li><a href="courses.html" class="footer__link">Business</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Contact Us</h3>
+          <ul class="footer__links">
+            <li class="footer__contact-item"><i class="fas fa-map-marker-alt"></i> 123 Learning Street, San Francisco, CA 94105</li>
+            <li class="footer__contact-item"><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li class="footer__contact-item"><i class="fas fa-envelope"></i> hello@eduverse.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-container container">
+        <p class="footer__copyright">&copy; 2024 EduVerse. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__link">Privacy Policy</a>
+          <a href="#" class="footer__link">Terms of Service</a>
+          <a href="#" class="footer__link">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script src="js/app.js" defer></script>
+  <script src="js/components.js" defer></script>
+</body>
+</html>

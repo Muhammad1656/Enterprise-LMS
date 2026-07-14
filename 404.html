@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | EduVerse</title>
+    <meta name="description" content="The page you are looking for could not be found. Navigate back to EduVerse or browse our courses.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <div class="error-page">
+        <div class="error-page__container">
+            <div class="error-page__code">404</div>
+            <h1 class="error-page__title">Oops! Page Not Found</h1>
+            <p class="error-page__text">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable. Don't worry, let us help you find your way back.</p>
+            <div class="error-page__actions">
+                <a href="index.html" class="btn btn--primary btn--lg"><i class="fas fa-home"></i> Back to Home</a>
+                <a href="courses.html" class="btn btn--outline btn--lg"><i class="fas fa-book"></i> Browse Courses</a>
+            </div>
+            <div class="error-page__search">
+                <input class="error-page__search-input" type="text" placeholder="Search for courses...">
+                <button class="error-page__search-btn" type="button">Search</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelector('.error-page__search-btn').addEventListener('click', () => {
+            const query = document.querySelector('.error-page__search-input').value.trim();
+            if (query) window.location.href = 'courses.html?q=' + encodeURIComponent(query);
+        });
+        document.querySelector('.error-page__search-input').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const query = e.target.value.trim();
+                if (query) window.location.href = 'courses.html?q=' + encodeURIComponent(query);
+            }
+        });
+    </script>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

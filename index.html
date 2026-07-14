@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduVerse - Transform your career with 1200+ premium online courses taught by industry experts. Learn web development, data science, design, and more.">
+    <title>EduVerse — Learn Without Limits | Online Learning Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar" id="navbar">
+        <div class="navbar__container container">
+            <a href="index.html" class="navbar__logo">
+                <i class="fas fa-graduation-cap navbar__logo-icon"></i>
+                <span>EduVerse</span>
+            </a>
+            <nav class="navbar__menu" id="navMenu" role="navigation" aria-label="Main navigation">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a href="index.html" class="navbar__link navbar__link--active">Home</a></li>
+                    <li class="navbar__item"><a href="courses.html" class="navbar__link">Courses</a></li>
+                    <li class="navbar__item"><a href="categories.html" class="navbar__link">Categories</a></li>
+                    <li class="navbar__item"><a href="about.html" class="navbar__link">About</a></li>
+                    <li class="navbar__item"><a href="blog.html" class="navbar__link">Blog</a></li>
+                    <li class="navbar__item"><a href="contact.html" class="navbar__link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="navbar__actions">
+                <button class="navbar__theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="login.html" class="btn btn--outline btn--sm">Log In</a>
+                <a href="register.html" class="btn btn--primary btn--sm">Sign Up</a>
+                <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== HERO ========== -->
+        <section class="hero">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <i class="fas fa-award"></i> #1 Online Learning Platform
+                    </div>
+                    <h1 class="hero__title">
+                        Learn Without <span class="text-gradient">Limits</span>, Grow Without <span class="text-gradient">Boundaries</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Unlock your potential with 1,200+ premium courses taught by world-class instructors. Master new skills at your own pace and transform your career.
+                    </p>
+                    <form class="hero__search">
+                        <input class="hero__search-input" type="text" placeholder="Search for courses...">
+                        <button class="hero__search-btn" type="button">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </form>
+                    <div class="hero__cta-group">
+                        <a href="courses.html" class="btn btn--primary btn--lg">
+                            <i class="fas fa-compass"></i> Explore Courses
+                        </a>
+                        <a href="register.html" class="btn btn--outline btn--lg">
+                            <i class="fas fa-rocket"></i> Get Started Free
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="https://picsum.photos/seed/eduverse-hero/600/500" alt="Students learning online on laptops">
+                </div>
+            </div>
+            <div class="hero__shape hero__shape--1"></div>
+            <div class="hero__shape hero__shape--2"></div>
+            <div class="hero__shape hero__shape--3"></div>
+        </section>
+
+        <!-- ========== STATS ========== -->
+        <section class="stats">
+            <div class="stats__grid container">
+                <div class="stat-card reveal">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-card__number" data-count="25000" data-suffix="+">0</h3>
+                    <p class="stat-card__label">Active Students</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="stat-card__number" data-count="1200" data-suffix="+">0</h3>
+                    <p class="stat-card__label">Online Courses</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="stat-card__number" data-count="300" data-suffix="+">0</h3>
+                    <p class="stat-card__label">Expert Instructors</p>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-card__icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="stat-card__number" data-count="98" data-suffix="%">0</h3>
+                    <p class="stat-card__label">Satisfaction Rate</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== POPULAR CATEGORIES ========== -->
+        <section class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Explore Popular Categories</h2>
+                    <p>Browse our most popular course categories and start your learning journey today</p>
+                </div>
+                <div class="grid grid--4">
+                    <div class="category-card reveal">
+                        <div class="category-card__icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="category-card__title">Web Development</h3>
+                        <p class="category-card__count">1,200+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-1">
+                        <div class="category-card__icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="category-card__title">Data Science</h3>
+                        <p class="category-card__count">800+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-2">
+                        <div class="category-card__icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="category-card__title">Design</h3>
+                        <p class="category-card__count">650+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-3">
+                        <div class="category-card__icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="category-card__title">Business</h3>
+                        <p class="category-card__count">900+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-4">
+                        <div class="category-card__icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 class="category-card__title">Marketing</h3>
+                        <p class="category-card__count">450+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-5">
+                        <div class="category-card__icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3 class="category-card__title">Photography</h3>
+                        <p class="category-card__count">300+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-6">
+                        <div class="category-card__icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3 class="category-card__title">Music</h3>
+                        <p class="category-card__count">250+ Courses</p>
+                    </div>
+                    <div class="category-card reveal reveal--delay-7">
+                        <div class="category-card__icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="category-card__title">Health &amp; Fitness</h3>
+                        <p class="category-card__count">400+ Courses</p>
+                    </div>
+                </div>
+                <div class="section__cta">
+                    <a href="categories.html" class="btn btn--outline">View All Categories <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FEATURED COURSES ========== -->
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Featured Courses</h2>
+                    <p>Hand-picked courses by our expert team to help you achieve your goals</p>
+                </div>
+                <div class="grid grid--courses">
+
+                    <!-- Course 1 -->
+                    <div class="course-card reveal">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course1/600/400" alt="Complete Web Development Bootcamp course thumbnail">
+                            <span class="course-card__badge--bestseller">Bestseller</span>
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Web Development</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">Complete Web Development Bootcamp</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 15.4K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 42 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=1" alt="Instructor Sarah Johnson">
+                                <span>Sarah Johnson</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="course-card__rating-text">4.8</span>
+                                <span class="course-card__rating-count">(15,400)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$89.99</span>
+                                <span class="course-card__price--original">$199.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 2 -->
+                    <div class="course-card reveal reveal--delay-1">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course2/600/400" alt="Advanced JavaScript Mastery course thumbnail">
+                            <span class="course-card__badge--hot">Hot</span>
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Programming</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">Advanced JavaScript Mastery</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 12.8K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 38 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=3" alt="Instructor Michael Chen">
+                                <span>Michael Chen</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="course-card__rating-text">4.9</span>
+                                <span class="course-card__rating-count">(12,800)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$94.99</span>
+                                <span class="course-card__price--original">$189.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 3 -->
+                    <div class="course-card reveal reveal--delay-2">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course3/600/400" alt="UI/UX Design Fundamentals course thumbnail">
+                            <span class="course-card__badge--new">New</span>
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Design</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">UI/UX Design Fundamentals</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 9.2K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 28 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=5" alt="Instructor Emily Rodriguez">
+                                <span>Emily Rodriguez</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="course-card__rating-text">4.7</span>
+                                <span class="course-card__rating-count">(9,200)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$79.99</span>
+                                <span class="course-card__price--original">$149.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 4 -->
+                    <div class="course-card reveal reveal--delay-3">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course4/600/400" alt="Python for Data Science course thumbnail">
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Data Science</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">Python for Data Science</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 18.5K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 45 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=7" alt="Instructor David Kim">
+                                <span>David Kim</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="course-card__rating-text">4.8</span>
+                                <span class="course-card__rating-count">(18,500)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$99.99</span>
+                                <span class="course-card__price--original">$249.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 5 -->
+                    <div class="course-card reveal reveal--delay-4">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course5/600/400" alt="Digital Marketing Strategy course thumbnail">
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Marketing</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">Digital Marketing Strategy</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 7.8K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 22 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=9" alt="Instructor Lisa Thompson">
+                                <span>Lisa Thompson</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="course-card__rating-text">4.6</span>
+                                <span class="course-card__rating-count">(7,800)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$69.99</span>
+                                <span class="course-card__price--original">$139.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 6 -->
+                    <div class="course-card reveal reveal--delay-5">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course6/600/400" alt="React and Node.js Full-Stack Development course thumbnail">
+                            <span class="course-card__badge--bestseller">Bestseller</span>
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Web Development</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">React &amp; Node.js Full-Stack</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 11.2K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 52 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=11" alt="Instructor Alex Rivera">
+                                <span>Alex Rivera</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="course-card__rating-text">4.9</span>
+                                <span class="course-card__rating-count">(11,200)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$109.99</span>
+                                <span class="course-card__price--original">$229.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 7 -->
+                    <div class="course-card reveal reveal--delay-6">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course7/600/400" alt="Machine Learning A-Z course thumbnail">
+                            <span class="course-card__badge--hot">Hot</span>
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">AI &amp; ML</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">Machine Learning A-Z</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 14.6K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 58 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=13" alt="Instructor Dr. Priya Patel">
+                                <span>Dr. Priya Patel</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="course-card__rating-text">4.8</span>
+                                <span class="course-card__rating-count">(14,600)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$119.99</span>
+                                <span class="course-card__price--original">$299.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course 8 -->
+                    <div class="course-card reveal reveal--delay-7">
+                        <div class="course-card__image-wrapper">
+                            <img class="course-card__image" src="https://picsum.photos/seed/course8/600/400" alt="Mobile App Development course thumbnail">
+                        </div>
+                        <div class="course-card__body">
+                            <span class="course-card__category">Mobile Development</span>
+                            <h3 class="course-card__title">
+                                <a href="course-detail.html">Mobile App Development</a>
+                            </h3>
+                            <div class="course-card__meta">
+                                <span class="course-card__meta-item"><i class="fas fa-users"></i> 8.4K Students</span>
+                                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 35 Hours</span>
+                            </div>
+                            <div class="course-card__instructor">
+                                <img src="https://i.pravatar.cc/100?img=15" alt="Instructor James Wilson">
+                                <span>James Wilson</span>
+                            </div>
+                            <div class="course-card__rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="course-card__rating-text">4.7</span>
+                                <span class="course-card__rating-count">(8,400)</span>
+                            </div>
+                        </div>
+                        <div class="course-card__footer">
+                            <div>
+                                <span class="course-card__price">$84.99</span>
+                                <span class="course-card__price--original">$179.99</span>
+                            </div>
+                            <a href="course-detail.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="section__cta">
+                    <a href="courses.html" class="btn btn--primary btn--lg">View All Courses <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== WHY CHOOSE US ========== -->
+        <section class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Why Choose EduVerse</h2>
+                    <p>We provide the best online learning experience with features designed for your success</p>
+                </div>
+                <div class="grid grid--3">
+                    <div class="feature-card reveal">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3 class="feature-card__title">Expert Instructors</h3>
+                        <p class="feature-card__text">Learn from industry professionals and experienced educators who bring real-world expertise to every course.</p>
+                    </div>
+                    <div class="feature-card reveal reveal--delay-1">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="feature-card__title">Flexible Learning</h3>
+                        <p class="feature-card__text">Study at your own pace with lifetime access to all course materials, available anytime, anywhere.</p>
+                    </div>
+                    <div class="feature-card reveal reveal--delay-2">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-infinity"></i>
+                        </div>
+                        <h3 class="feature-card__title">Lifetime Access</h3>
+                        <p class="feature-card__text">Once enrolled, access your courses forever. Go back and review material whenever you need a refresher.</p>
+                    </div>
+                    <div class="feature-card reveal reveal--delay-3">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="feature-card__title">Certificates</h3>
+                        <p class="feature-card__text">Earn recognized certificates upon completion that you can share with employers and on LinkedIn.</p>
+                    </div>
+                    <div class="feature-card reveal reveal--delay-4">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="feature-card__title">Community Support</h3>
+                        <p class="feature-card__text">Join a thriving community of learners. Get help, share knowledge, and network with peers worldwide.</p>
+                    </div>
+                    <div class="feature-card reveal reveal--delay-5">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="feature-card__title">Money-Back Guarantee</h3>
+                        <p class="feature-card__text">Not satisfied? Get a full refund within 30 days, no questions asked. Your satisfaction is our priority.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TOP INSTRUCTORS ========== -->
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Learn from the Best</h2>
+                    <p>Our instructors are industry leaders with years of real-world experience</p>
+                </div>
+                <div class="grid grid--4">
+
+                    <!-- Instructor 1 -->
+                    <div class="instructor-card reveal">
+                        <div class="instructor-card__image">
+                            <img src="https://i.pravatar.cc/200?img=1" alt="Instructor Sarah Johnson">
+                        </div>
+                        <h3 class="instructor-card__name">Sarah Johnson</h3>
+                        <p class="instructor-card__role">Web Development Lead</p>
+                        <div class="instructor-card__stats">
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">15</span>
+                                <span class="instructor-card__stat-label">Courses</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">45K</span>
+                                <span class="instructor-card__stat-label">Students</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">4.9</span>
+                                <span class="instructor-card__stat-label">Rating</span>
+                            </div>
+                        </div>
+                        <div class="instructor-card__social">
+                            <a href="#" class="instructor-card__social-link" aria-label="Sarah Johnson on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="Sarah Johnson on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="Sarah Johnson on GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Instructor 2 -->
+                    <div class="instructor-card reveal reveal--delay-1">
+                        <div class="instructor-card__image">
+                            <img src="https://i.pravatar.cc/200?img=3" alt="Instructor Michael Chen">
+                        </div>
+                        <h3 class="instructor-card__name">Michael Chen</h3>
+                        <p class="instructor-card__role">Senior Software Engineer</p>
+                        <div class="instructor-card__stats">
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">12</span>
+                                <span class="instructor-card__stat-label">Courses</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">38K</span>
+                                <span class="instructor-card__stat-label">Students</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">4.8</span>
+                                <span class="instructor-card__stat-label">Rating</span>
+                            </div>
+                        </div>
+                        <div class="instructor-card__social">
+                            <a href="#" class="instructor-card__social-link" aria-label="Michael Chen on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="Michael Chen on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="Michael Chen on GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Instructor 3 -->
+                    <div class="instructor-card reveal reveal--delay-2">
+                        <div class="instructor-card__image">
+                            <img src="https://i.pravatar.cc/200?img=5" alt="Instructor Emily Rodriguez">
+                        </div>
+                        <h3 class="instructor-card__name">Emily Rodriguez</h3>
+                        <p class="instructor-card__role">UX Design Director</p>
+                        <div class="instructor-card__stats">
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">8</span>
+                                <span class="instructor-card__stat-label">Courses</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">22K</span>
+                                <span class="instructor-card__stat-label">Students</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">4.9</span>
+                                <span class="instructor-card__stat-label">Rating</span>
+                            </div>
+                        </div>
+                        <div class="instructor-card__social">
+                            <a href="#" class="instructor-card__social-link" aria-label="Emily Rodriguez on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="Emily Rodriguez on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="Emily Rodriguez on Dribbble"><i class="fab fa-dribbble"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Instructor 4 -->
+                    <div class="instructor-card reveal reveal--delay-3">
+                        <div class="instructor-card__image">
+                            <img src="https://i.pravatar.cc/200?img=7" alt="Instructor David Kim">
+                        </div>
+                        <h3 class="instructor-card__name">David Kim</h3>
+                        <p class="instructor-card__role">Data Science Expert</p>
+                        <div class="instructor-card__stats">
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">10</span>
+                                <span class="instructor-card__stat-label">Courses</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">52K</span>
+                                <span class="instructor-card__stat-label">Students</span>
+                            </div>
+                            <div class="instructor-card__stat">
+                                <span class="instructor-card__stat-value">4.8</span>
+                                <span class="instructor-card__stat-label">Rating</span>
+                            </div>
+                        </div>
+                        <div class="instructor-card__social">
+                            <a href="#" class="instructor-card__social-link" aria-label="David Kim on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="David Kim on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="instructor-card__social-link" aria-label="David Kim on GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== LEARNING STEPS ========== -->
+        <section class="section section--alt">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Start Learning in 4 Easy Steps</h2>
+                    <p>Getting started with EduVerse is simple and straightforward</p>
+                </div>
+                <div class="steps">
+                    <div class="steps__grid">
+                        <div class="step-card reveal">
+                            <span class="step-card__number">01</span>
+                            <div class="step-card__icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3 class="step-card__title">Browse &amp; Choose</h3>
+                            <p class="step-card__text">Explore our vast library of courses across 50+ categories and find the perfect match for your goals.</p>
+                        </div>
+                        <div class="step-card reveal reveal--delay-1">
+                            <span class="step-card__number">02</span>
+                            <div class="step-card__icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <h3 class="step-card__title">Enroll &amp; Learn</h3>
+                            <p class="step-card__text">Sign up for your chosen course and start learning immediately with instant access to all materials.</p>
+                        </div>
+                        <div class="step-card reveal reveal--delay-2">
+                            <span class="step-card__number">03</span>
+                            <div class="step-card__icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3 class="step-card__title">Practice &amp; Build</h3>
+                            <p class="step-card__text">Apply your new skills with hands-on projects, coding exercises, and real-world assignments.</p>
+                        </div>
+                        <div class="step-card reveal reveal--delay-3">
+                            <span class="step-card__number">04</span>
+                            <div class="step-card__icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3 class="step-card__title">Get Certified</h3>
+                            <p class="step-card__text">Complete your course, pass the assessment, and earn a recognized certificate to showcase your skills.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS ========== -->
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2>What Our Students Say</h2>
+                    <p>Hear from thousands of satisfied learners who transformed their careers</p>
+                </div>
+                <div class="testimonial-slider">
+                    <div class="testimonial-slider__track">
+
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-slider__slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-card__quote">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-card__text">This platform completely transformed my career. The web development bootcamp gave me the skills I needed to land my dream job at a top tech company. The instructors are incredible and the community support is unmatched.</p>
+                                <div class="testimonial-card__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="testimonial-card__author">
+                                    <img src="https://i.pravatar.cc/100?img=20" alt="Student Amanda Foster">
+                                    <div class="testimonial-card__author-info">
+                                        <h4 class="testimonial-card__author-name">Amanda Foster</h4>
+                                        <p class="testimonial-card__author-role">Software Developer at Google</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-slider__slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-card__quote">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-card__text">The quality of instruction is unmatched. I have tried multiple online platforms, but EduVerse stands out with its structured curriculum and hands-on approach to learning. Worth every penny!</p>
+                                <div class="testimonial-card__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="testimonial-card__author">
+                                    <img src="https://i.pravatar.cc/100?img=22" alt="Student Ryan Mitchell">
+                                    <div class="testimonial-card__author-info">
+                                        <h4 class="testimonial-card__author-name">Ryan Mitchell</h4>
+                                        <p class="testimonial-card__author-role">UX Designer at Apple</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-slider__slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-card__quote">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-card__text">I went from zero coding knowledge to building full-stack applications in just 6 months. The step-by-step approach and project-based learning made all the difference. I cannot recommend EduVerse enough!</p>
+                                <div class="testimonial-card__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="testimonial-card__author">
+                                    <img src="https://i.pravatar.cc/100?img=24" alt="Student Jessica Wong">
+                                    <div class="testimonial-card__author-info">
+                                        <h4 class="testimonial-card__author-name">Jessica Wong</h4>
+                                        <p class="testimonial-card__author-role">Full-Stack Developer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 4 -->
+                        <div class="testimonial-slider__slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-card__quote">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-card__text">The data science course exceeded my expectations. The practical examples and real-world datasets made complex concepts easy to understand. I now use these skills daily in my work.</p>
+                                <div class="testimonial-card__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <div class="testimonial-card__author">
+                                    <img src="https://i.pravatar.cc/100?img=26" alt="Student Carlos Mendez">
+                                    <div class="testimonial-card__author-info">
+                                        <h4 class="testimonial-card__author-name">Carlos Mendez</h4>
+                                        <p class="testimonial-card__author-role">Data Analyst at Amazon</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 5 -->
+                        <div class="testimonial-slider__slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-card__quote">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-card__text">Best investment in my professional development. The marketing courses helped me transition from traditional to digital marketing, and I have seen a 200% increase in campaign performance.</p>
+                                <div class="testimonial-card__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="testimonial-card__author">
+                                    <img src="https://i.pravatar.cc/100?img=28" alt="Student Sarah O'Brien">
+                                    <div class="testimonial-card__author-info">
+                                        <h4 class="testimonial-card__author-name">Sarah O'Brien</h4>
+                                        <p class="testimonial-card__author-role">Marketing Manager</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 6 -->
+                        <div class="testimonial-slider__slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-card__quote">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-card__text">The instructors are world-class professionals who know how to explain complex machine learning concepts in an accessible way. The hands-on labs and projects are exceptional.</p>
+                                <div class="testimonial-card__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="testimonial-card__author">
+                                    <img src="https://i.pravatar.cc/100?img=30" alt="Student Daniel Nakamura">
+                                    <div class="testimonial-card__author-info">
+                                        <h4 class="testimonial-card__author-name">Daniel Nakamura</h4>
+                                        <p class="testimonial-card__author-role">ML Engineer at Meta</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="testimonial-slider__controls">
+                        <button class="testimonial-slider__btn testimonial-slider__btn--prev" aria-label="Previous testimonial">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="testimonial-slider__dots"></div>
+                        <button class="testimonial-slider__btn testimonial-slider__btn--next" aria-label="Next testimonial">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== NEWSLETTER ========== -->
+        <section class="newsletter">
+            <div class="newsletter__container container">
+                <h2 class="newsletter__title">Stay Updated with EduVerse</h2>
+                <p class="newsletter__text">Subscribe to our newsletter and get the latest courses, learning tips, and exclusive offers delivered to your inbox.</p>
+                <form class="newsletter__form">
+                    <input class="newsletter__input" type="email" placeholder="Enter your email address" required>
+                    <button class="newsletter__btn" type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+                <p class="newsletter__note"><i class="fas fa-lock"></i> We respect your privacy. Unsubscribe at any time.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer__main">
+            <div class="footer__grid container">
+                <div class="footer__column">
+                    <a href="index.html" class="footer__logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>EduVerse</span>
+                    </a>
+                    <p class="footer__about-text">Empowering learners worldwide with premium online courses taught by industry experts. Transform your career with EduVerse.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Quick Links</h3>
+                    <ul class="footer__links">
+                        <li><a href="about.html" class="footer__link">About Us</a></li>
+                        <li><a href="courses.html" class="footer__link">Courses</a></li>
+                        <li><a href="categories.html" class="footer__link">Categories</a></li>
+                        <li><a href="blog.html" class="footer__link">Blog</a></li>
+                        <li><a href="contact.html" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Categories</h3>
+                    <ul class="footer__links">
+                        <li><a href="courses.html" class="footer__link">Web Development</a></li>
+                        <li><a href="courses.html" class="footer__link">Data Science</a></li>
+                        <li><a href="courses.html" class="footer__link">Design</a></li>
+                        <li><a href="courses.html" class="footer__link">Marketing</a></li>
+                        <li><a href="courses.html" class="footer__link">Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__title">Contact Us</h3>
+                    <ul class="footer__links">
+                        <li class="footer__contact-item"><i class="fas fa-map-marker-alt"></i> 123 Learning Street, San Francisco, CA 94105</li>
+                        <li class="footer__contact-item"><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li class="footer__contact-item"><i class="fas fa-envelope"></i> hello@eduverse.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="footer__bottom-container container">
+                <p class="footer__copyright">&copy; 2024 EduVerse. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#" class="footer__link">Privacy Policy</a>
+                    <a href="#" class="footer__link">Terms of Service</a>
+                    <a href="#" class="footer__link">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+    <script src="js/components.js" defer></script>
+</body>
+</html>

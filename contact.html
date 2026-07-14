@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | EduVerse</title>
+    <meta name="description" content="Get in touch with EduVerse. We are here to help with any questions about our courses, platform, or partnership opportunities.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar navbar--inner" id="navbar">
+        <div class="container navbar__container">
+            <a href="index.html" class="navbar__logo">
+                <i class="fas fa-graduation-cap"></i> EduVerse
+            </a>
+            <nav class="navbar__menu" id="navMenu">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a href="index.html" class="navbar__link">Home</a></li>
+                    <li class="navbar__item"><a href="courses.html" class="navbar__link">Courses</a></li>
+                    <li class="navbar__item"><a href="about.html" class="navbar__link">About</a></li>
+                    <li class="navbar__item"><a href="blog.html" class="navbar__link">Blog</a></li>
+                    <li class="navbar__item"><a href="contact.html" class="navbar__link navbar__link--active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="navbar__actions">
+                <button class="navbar__theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="login.html" class="btn btn--outline btn--sm">Log In</a>
+                <a href="signup.html" class="btn btn--primary btn--sm">Sign Up</a>
+                <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1 class="page-banner__title">Contact Us</h1>
+            <nav class="page-banner__breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Contact</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-info__grid">
+                <div class="contact-info__card">
+                    <div class="contact-info__icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="contact-info__title">Our Office</h3>
+                    <p class="contact-info__text">123 Learning Street, San Francisco, CA 94105</p>
+                </div>
+                <div class="contact-info__card">
+                    <div class="contact-info__icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="contact-info__title">Call Us</h3>
+                    <p class="contact-info__text">+1 (555) 123-4567<br>Mon-Fri, 9AM-6PM PST</p>
+                </div>
+                <div class="contact-info__card">
+                    <div class="contact-info__icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="contact-info__title">Email Us</h3>
+                    <p class="contact-info__text">hello@eduverse.com<br>support@eduverse.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="section section--alt">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 class="contact-form__title">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="grid grid--2">
+                            <div class="form-group form-group--icon">
+                                <label for="contactName">Full Name <span class="required">*</span></label>
+                                <i class="form-group__icon fas fa-user"></i>
+                                <input class="form-group__input" type="text" id="contactName" name="name" placeholder="Your full name" required>
+                                <div class="form-group__error"></div>
+                            </div>
+                            <div class="form-group form-group--icon">
+                                <label for="contactEmail">Email Address <span class="required">*</span></label>
+                                <i class="form-group__icon fas fa-envelope"></i>
+                                <input class="form-group__input" type="email" id="contactEmail" name="email" placeholder="Your email address" required>
+                                <div class="form-group__error"></div>
+                            </div>
+                        </div>
+                        <div class="form-group form-group--icon">
+                            <label for="contactSubject">Subject <span class="required">*</span></label>
+                            <i class="form-group__icon fas fa-tag"></i>
+                            <input class="form-group__input" type="text" id="contactSubject" name="subject" placeholder="What is this about?" required>
+                            <div class="form-group__error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message <span class="required">*</span></label>
+                            <textarea class="form-group__textarea" id="contactMessage" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+                            <div class="form-group__error"></div>
+                        </div>
+                        <button class="btn btn--primary btn--lg btn--block" type="submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Map -->
+                <div class="contact-map">
+                    <div class="contact-map__placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Interactive map would be displayed here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container" style="max-width: 800px; margin: auto;">
+            <div class="section__header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            <div class="accordion">
+                <!-- FAQ 1 - Active -->
+                <div class="accordion__item accordion__item--active">
+                    <div class="accordion__header" role="button" aria-expanded="true">
+                        <h4 class="accordion__title">
+                            <i class="fas fa-question-circle"></i> How do I enroll in a course?
+                        </h4>
+                        <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="accordion__body" style="max-height: 500px;">
+                        <div class="accordion__content">
+                            <p>Simply browse our course catalog, select the course you are interested in, and click the Enroll Now button. You can pay securely with a credit card, PayPal, or other supported payment methods. Once enrolled, you will have immediate access to all course materials.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion__item">
+                    <div class="accordion__header" role="button" aria-expanded="false">
+                        <h4 class="accordion__title">
+                            <i class="fas fa-question-circle"></i> Can I get a refund if I am not satisfied?
+                        </h4>
+                        <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="accordion__body">
+                        <div class="accordion__content">
+                            <p>Yes! We offer a 30-day money-back guarantee on all courses. If you are not satisfied with your purchase, simply contact our support team within 30 days for a full refund, no questions asked.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion__item">
+                    <div class="accordion__header" role="button" aria-expanded="false">
+                        <h4 class="accordion__title">
+                            <i class="fas fa-question-circle"></i> Do I get a certificate after completing a course?
+                        </h4>
+                        <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="accordion__body">
+                        <div class="accordion__content">
+                            <p>Yes, upon successful completion of a course, you will receive a digital certificate that you can download, print, or share on your LinkedIn profile. Our certificates are recognized by many employers and institutions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion__item">
+                    <div class="accordion__header" role="button" aria-expanded="false">
+                        <h4 class="accordion__title">
+                            <i class="fas fa-question-circle"></i> How long do I have access to a course?
+                        </h4>
+                        <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="accordion__body">
+                        <div class="accordion__content">
+                            <p>Once you enroll in a course, you have lifetime access. You can learn at your own pace and revisit the material as many times as you want. There are no time limits or deadlines.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="accordion__item">
+                    <div class="accordion__header" role="button" aria-expanded="false">
+                        <h4 class="accordion__title">
+                            <i class="fas fa-question-circle"></i> Are the courses suitable for beginners?
+                        </h4>
+                        <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="accordion__body">
+                        <div class="accordion__content">
+                            <p>Absolutely! We offer courses for all skill levels, from complete beginners to advanced professionals. Each course clearly indicates its difficulty level, and many include prerequisite recommendations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="accordion__item">
+                    <div class="accordion__header" role="button" aria-expanded="false">
+                        <h4 class="accordion__title">
+                            <i class="fas fa-question-circle"></i> How can I contact an instructor?
+                        </h4>
+                        <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="accordion__body">
+                        <div class="accordion__content">
+                            <p>You can reach out to instructors through the course discussion board, direct messaging, or during live Q&A sessions. Most instructors respond within 24-48 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="index.html" class="footer__logo">
+                        <i class="fas fa-graduation-cap"></i> EduVerse
+                    </a>
+                    <p class="footer__description">Empowering learners worldwide with high-quality online education. Join millions of students and start your learning journey today.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html" class="footer__link">Home</a></li>
+                        <li><a href="courses.html" class="footer__link">Courses</a></li>
+                        <li><a href="about.html" class="footer__link">About Us</a></li>
+                        <li><a href="blog.html" class="footer__link">Blog</a></li>
+                        <li><a href="contact.html" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Categories</h4>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Web Development</a></li>
+                        <li><a href="#" class="footer__link">Data Science</a></li>
+                        <li><a href="#" class="footer__link">Digital Marketing</a></li>
+                        <li><a href="#" class="footer__link">UX/UI Design</a></li>
+                        <li><a href="#" class="footer__link">Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Contact Info</h4>
+                    <ul class="footer__contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Learning Street, San Francisco, CA 94105</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@eduverse.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 EduVerse. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+</html>

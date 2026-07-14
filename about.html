@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about EduVerse's mission to democratize education worldwide. Meet our leadership team and discover our story of empowering 25,000+ learners.">
+  <title>About Us | EduVerse - Online Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar navbar--inner" id="navbar">
+    <div class="navbar__container container">
+      <a href="index.html" class="navbar__logo">
+        <i class="fas fa-graduation-cap navbar__logo-icon"></i>
+        <span>EduVerse</span>
+      </a>
+      <nav class="navbar__menu" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li class="navbar__item"><a href="index.html" class="navbar__link">Home</a></li>
+          <li class="navbar__item"><a href="courses.html" class="navbar__link">Courses</a></li>
+          <li class="navbar__item"><a href="categories.html" class="navbar__link">Categories</a></li>
+          <li class="navbar__item"><a href="about.html" class="navbar__link navbar__link--active">About</a></li>
+          <li class="navbar__item"><a href="blog.html" class="navbar__link">Blog</a></li>
+          <li class="navbar__item"><a href="contact.html" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <button class="navbar__theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn--outline btn--sm">Log In</a>
+        <a href="register.html" class="btn btn--primary btn--sm">Sign Up</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE BANNER ==================== -->
+  <section class="page-banner">
+    <div class="page-banner__container container">
+      <h1 class="page-banner__title">About EduVerse</h1>
+      <div class="page-banner__breadcrumb">
+        <a href="index.html" class="page-banner__breadcrumb-link">Home</a>
+        <span class="page-banner__breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+        <span>About</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+    <!-- Section 1: Our Story -->
+    <section class="section">
+      <div class="container">
+        <div class="story grid grid--2" style="align-items: center; gap: 4rem;">
+          <div class="story__image-wrapper reveal">
+            <img src="https://picsum.photos/seed/about-story/600/450" alt="The EduVerse Story &amp; Team" style="width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+          </div>
+          <div class="story__content reveal reveal--delay-1">
+            <span class="badge badge--primary" style="margin-bottom: 1rem; display: inline-block;">Our Story</span>
+            <h2 style="font-size: 2.25rem; margin-bottom: 1.25rem;">Democratizing Education Since 2018</h2>
+            <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">EduVerse was founded with a simple but radical premise: high-quality, world-class education should not be locked behind geography or prohibitive tuition costs. What began in 2018 as a small repository of open-source programming tutorials has rapidly grown into a premier global online learning ecosystem.</p>
+            <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">Our founders—a collective of veteran software engineers and university professors—recognized that traditional higher education was failing to keep pace with the hyper-accelerating demands of the digital economy. They set out to build an interactive learning platform that eliminates fluff and focuses exclusively on job-ready competencies.</p>
+            <p style="color: var(--text-secondary); line-height: 1.7;">Today, EduVerse proudly serves over 25,000 active students across more than 150 countries. Whether helping a career switcher land their first web development role or upskilling an entire corporate engineering division, our core commitment remains unchanged: student transformation above all else.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Animated Stats Bar -->
+    <section class="stats">
+      <div class="stats__grid container">
+        
+        <div class="stat-card reveal">
+          <div class="stat-card__icon"><i class="fas fa-users"></i></div>
+          <h3 class="stat-card__number" data-count="25000" data-suffix="+">0</h3>
+          <p class="stat-card__label">Active Students</p>
+        </div>
+
+        <div class="stat-card reveal reveal--delay-1">
+          <div class="stat-card__icon"><i class="fas fa-book-open"></i></div>
+          <h3 class="stat-card__number" data-count="1200" data-suffix="+">0</h3>
+          <p class="stat-card__label">Online Courses</p>
+        </div>
+
+        <div class="stat-card reveal reveal--delay-2">
+          <div class="stat-card__icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3 class="stat-card__number" data-count="300" data-suffix="+">0</h3>
+          <p class="stat-card__label">Expert Instructors</p>
+        </div>
+
+        <div class="stat-card reveal reveal--delay-3">
+          <div class="stat-card__icon"><i class="fas fa-star"></i></div>
+          <h3 class="stat-card__number" data-count="98" data-suffix="%">0</h3>
+          <p class="stat-card__label">Satisfaction Rate</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Mission & Vision -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Our Mission &amp; Values</h2>
+          <p class="section__subtitle">The foundational principles that guide every decision we make at EduVerse</p>
+        </div>
+
+        <div class="grid grid--3">
+          <!-- Card 1 -->
+          <div class="mission-card reveal" style="padding: 2.5rem 2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); text-align: center; transition: var(--transition-base);">
+            <div style="width: 70px; height: 70px; border-radius: 50%; background: rgba(99, 102, 241, 0.1); color: var(--clr-primary); display: flex; align-items: center; justify-content: center; font-size: 1.75rem; margin: 0 auto 1.5rem;">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 1rem;">Our Mission</h3>
+            <p style="color: var(--text-secondary); line-height: 1.7; margin: 0;">To democratize global education by providing accessible, affordable, and rigorous learning experiences that empower individuals anywhere to unlock their economic and intellectual potential.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="mission-card reveal reveal--delay-1" style="padding: 2.5rem 2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); text-align: center; transition: var(--transition-base);">
+            <div style="width: 70px; height: 70px; border-radius: 50%; background: rgba(99, 102, 241, 0.1); color: var(--clr-primary); display: flex; align-items: center; justify-content: center; font-size: 1.75rem; margin: 0 auto 1.5rem;">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 1rem;">Our Vision</h3>
+            <p style="color: var(--text-secondary); line-height: 1.7; margin: 0;">To become the world's most trusted career advancement ecosystem, bridging the gap between talent and opportunity while cultivating a more innovative and skilled global workforce.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="mission-card reveal reveal--delay-2" style="padding: 2.5rem 2rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); text-align: center; transition: var(--transition-base);">
+            <div style="width: 70px; height: 70px; border-radius: 50%; background: rgba(99, 102, 241, 0.1); color: var(--clr-primary); display: flex; align-items: center; justify-content: center; font-size: 1.75rem; margin: 0 auto 1.5rem;">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 1rem;">Our Values</h3>
+            <p style="color: var(--text-secondary); line-height: 1.7; margin: 0;">We champion lifelong curiosity, radical inclusivity, and relentless excellence. We believe every student's journey is unique, and our platform is built to celebrate and support every single step.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Meet Our Team -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Meet Our Leadership</h2>
+          <p class="section__subtitle">The dedicated technologists, educators, and creators driving our platform forward</p>
+        </div>
+
+        <div class="grid grid--4">
+          
+          <!-- Team Member 1 -->
+          <div class="team-card reveal" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; text-align: center; transition: var(--transition-base);">
+            <div style="position: relative; overflow: hidden; padding-top: 100%;">
+              <img src="https://i.pravatar.cc/400?img=52" alt="Jonathan Blake" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 1.5rem;">
+              <h3 style="font-size: 1.15rem; margin-bottom: 0.25rem;">Jonathan Blake</h3>
+              <p style="color: var(--clr-primary); font-size: 0.9rem; font-weight: 500; margin-bottom: 1rem;">CEO &amp; Founder</p>
+              <div style="display: flex; justify-content: center; gap: 0.75rem;">
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Jonathan Blake on Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Jonathan Blake on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="team-card reveal reveal--delay-1" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; text-align: center; transition: var(--transition-base);">
+            <div style="position: relative; overflow: hidden; padding-top: 100%;">
+              <img src="https://i.pravatar.cc/400?img=47" alt="Maria Santos" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 1.5rem;">
+              <h3 style="font-size: 1.15rem; margin-bottom: 0.25rem;">Maria Santos</h3>
+              <p style="color: var(--clr-primary); font-size: 0.9rem; font-weight: 500; margin-bottom: 1rem;">Chief Technology Officer</p>
+              <div style="display: flex; justify-content: center; gap: 0.75rem;">
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Maria Santos on Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Maria Santos on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Maria Santos on GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="team-card reveal reveal--delay-2" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; text-align: center; transition: var(--transition-base);">
+            <div style="position: relative; overflow: hidden; padding-top: 100%;">
+              <img src="https://i.pravatar.cc/400?img=12" alt="David Park" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 1.5rem;">
+              <h3 style="font-size: 1.15rem; margin-bottom: 0.25rem;">David Park</h3>
+              <p style="color: var(--clr-primary); font-size: 0.9rem; font-weight: 500; margin-bottom: 1rem;">Head of Design &amp; UX</p>
+              <div style="display: flex; justify-content: center; gap: 0.75rem;">
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="David Park on Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="David Park on Dribbble"><i class="fab fa-dribbble"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 4 -->
+          <div class="team-card reveal reveal--delay-3" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; text-align: center; transition: var(--transition-base);">
+            <div style="position: relative; overflow: hidden; padding-top: 100%;">
+              <img src="https://i.pravatar.cc/400?img=44" alt="Aisha Khan" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: 1.5rem;">
+              <h3 style="font-size: 1.15rem; margin-bottom: 0.25rem;">Aisha Khan</h3>
+              <p style="color: var(--clr-primary); font-size: 0.9rem; font-weight: 500; margin-bottom: 1rem;">VP of Content Architecture</p>
+              <div style="display: flex; justify-content: center; gap: 0.75rem;">
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Aisha Khan on Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color: var(--text-muted); transition: var(--transition-fast);" aria-label="Aisha Khan on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Why Choose EduVerse -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Why Choose EduVerse</h2>
+          <p class="section__subtitle">Discover what sets our learning platform apart from the competition</p>
+        </div>
+
+        <div class="grid grid--3">
+          
+          <div class="feature-card reveal">
+            <div class="feature-card__icon"><i class="fas fa-medal"></i></div>
+            <h3 class="feature-card__title">Award-Winning Courses</h3>
+            <p class="feature-card__text">Our courses are consistently recognized by industry organizations and tech corporations for their pedagogical excellence and practical rigor.</p>
+          </div>
+
+          <div class="feature-card reveal reveal--delay-1">
+            <div class="feature-card__icon"><i class="fas fa-globe"></i></div>
+            <h3 class="feature-card__title">Global Learner Community</h3>
+            <p class="feature-card__text">Collaborate with peers from 150+ countries in our active discussion forums, study groups, and hackathons.</p>
+          </div>
+
+          <div class="feature-card reveal reveal--delay-2">
+            <div class="feature-card__icon"><i class="fas fa-sync"></i></div>
+            <h3 class="feature-card__title">Always Up-to-Date</h3>
+            <p class="feature-card__text">We continuously refresh our curriculum every quarter so you never learn outdated frameworks or deprecated coding practices.</p>
+          </div>
+
+          <div class="feature-card reveal reveal--delay-3">
+            <div class="feature-card__icon"><i class="fas fa-headset"></i></div>
+            <h3 class="feature-card__title">24/7 Academic Support</h3>
+            <p class="feature-card__text">Get stuck on a complex coding bug? Our dedicated teaching assistants and peer mentors are available around the clock to help you out.</p>
+          </div>
+
+          <div class="feature-card reveal reveal--delay-4">
+            <div class="feature-card__icon"><i class="fas fa-dollar-sign"></i></div>
+            <h3 class="feature-card__title">Transparent, Affordable Pricing</h3>
+            <p class="feature-card__text">Enjoy competitive pricing with frequent scholarships and student discounts because great education should never put you into debt.</p>
+          </div>
+
+          <div class="feature-card reveal reveal--delay-5">
+            <div class="feature-card__icon"><i class="fas fa-handshake"></i></div>
+            <h3 class="feature-card__title">Corporate Industry Partnerships</h3>
+            <p class="feature-card__text">Our hiring partners actively review top student portfolios from our capstone bootcamps, creating direct pathways to employment.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="newsletter">
+    <div class="newsletter__container container">
+      <h2 class="newsletter__title">Stay Updated with EduVerse</h2>
+      <p class="newsletter__text">Subscribe to our newsletter and get the latest courses, learning tips, and exclusive offers delivered directly to your inbox.</p>
+      <form class="newsletter__form">
+        <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email for newsletter">
+        <button type="submit" class="newsletter__btn">Subscribe <i class="fas fa-paper-plane"></i></button>
+      </form>
+      <p class="newsletter__note"><i class="fas fa-lock"></i> We respect your privacy. Unsubscribe at any time.</p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="footer__grid container">
+        <div class="footer__column">
+          <a href="index.html" class="footer__logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>EduVerse</span>
+          </a>
+          <p class="footer__about-text">Empowering learners worldwide with premium online courses taught by industry experts. Transform your career with EduVerse.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="about.html" class="footer__link">About Us</a></li>
+            <li><a href="courses.html" class="footer__link">Courses</a></li>
+            <li><a href="categories.html" class="footer__link">Categories</a></li>
+            <li><a href="blog.html" class="footer__link">Blog</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Categories</h3>
+          <ul class="footer__links">
+            <li><a href="courses.html" class="footer__link">Web Development</a></li>
+            <li><a href="courses.html" class="footer__link">Data Science</a></li>
+            <li><a href="courses.html" class="footer__link">Design</a></li>
+            <li><a href="courses.html" class="footer__link">Marketing</a></li>
+            <li><a href="courses.html" class="footer__link">Business</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Contact Us</h3>
+          <ul class="footer__links">
+            <li class="footer__contact-item"><i class="fas fa-map-marker-alt"></i> 123 Learning Street, San Francisco, CA 94105</li>
+            <li class="footer__contact-item"><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li class="footer__contact-item"><i class="fas fa-envelope"></i> hello@eduverse.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-container container">
+        <p class="footer__copyright">&copy; 2024 EduVerse. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__link">Privacy Policy</a>
+          <a href="#" class="footer__link">Terms of Service</a>
+          <a href="#" class="footer__link">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script src="js/app.js" defer></script>
+  <script src="js/components.js" defer></script>
+</body>
+</html>

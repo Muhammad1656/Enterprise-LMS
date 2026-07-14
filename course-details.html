@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master web development from scratch. Learn HTML, CSS, JavaScript, React, Node.js and more in this comprehensive 42-hour bootcamp on EduVerse.">
+  <title>Complete Web Development Bootcamp | EduVerse - Online Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar navbar--inner" id="navbar">
+    <div class="navbar__container container">
+      <a href="index.html" class="navbar__logo">
+        <i class="fas fa-graduation-cap navbar__logo-icon"></i>
+        <span>EduVerse</span>
+      </a>
+      <nav class="navbar__menu" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li class="navbar__item"><a href="index.html" class="navbar__link">Home</a></li>
+          <li class="navbar__item"><a href="courses.html" class="navbar__link navbar__link--active">Courses</a></li>
+          <li class="navbar__item"><a href="categories.html" class="navbar__link">Categories</a></li>
+          <li class="navbar__item"><a href="about.html" class="navbar__link">About</a></li>
+          <li class="navbar__item"><a href="blog.html" class="navbar__link">Blog</a></li>
+          <li class="navbar__item"><a href="contact.html" class="navbar__link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <button class="navbar__theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn--outline btn--sm">Log In</a>
+        <a href="register.html" class="btn btn--primary btn--sm">Sign Up</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE BANNER ==================== -->
+  <section class="page-banner">
+    <div class="page-banner__container container">
+      <h1 class="page-banner__title">Complete Web Development Bootcamp</h1>
+      <div class="page-banner__breadcrumb">
+        <a href="index.html" class="page-banner__breadcrumb-link">Home</a>
+        <span class="page-banner__breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+        <a href="courses.html" class="page-banner__breadcrumb-link">Courses</a>
+        <span class="page-banner__breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+        <span>Course Details</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN COURSE DETAILS ==================== -->
+  <main>
+    <section class="section">
+      <div class="course-detail container">
+        
+        <!-- MAIN CONTENT AREA -->
+        <div class="course-detail__main">
+          
+          <!-- Tabs Component -->
+          <div class="tabs">
+            <nav class="tabs__nav" role="tablist">
+              <button class="tabs__btn tabs__btn--active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
+              <button class="tabs__btn" data-tab="curriculum" role="tab" aria-selected="false">Curriculum</button>
+              <button class="tabs__btn" data-tab="instructor" role="tab" aria-selected="false">Instructor</button>
+              <button class="tabs__btn" data-tab="reviews" role="tab" aria-selected="false">Reviews</button>
+            </nav>
+
+            <!-- Overview Panel -->
+            <div id="overview" class="tabs__panel tabs__panel--active" role="tabpanel">
+              <h3>About This Course</h3>
+              <p>This comprehensive web development bootcamp takes you from absolute beginner to professional developer. You will learn the most in-demand technologies and frameworks used by top companies worldwide.</p>
+              <p>By the end of this course, you will have built 15+ real-world projects and have the skills to land a job as a web developer or freelancer. Our curriculum is constantly updated to reflect the latest industry standards and best practices.</p>
+
+              <h4 style="margin-top: 2rem;">What You Will Learn</h4>
+              <div class="grid grid--2" style="margin-top: 1rem; gap: 1rem;">
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Build 15+ real-world projects from scratch</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Master HTML5, CSS3, and modern JavaScript</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Learn React, Node.js, Express, and MongoDB</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Understand responsive design and mobile-first development</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Deploy applications to cloud platforms</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Version control with Git and GitHub</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>RESTful API design and implementation</span>
+                </div>
+                <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                  <i class="fas fa-check-circle" style="color: var(--clr-success); margin-top: 0.25rem;"></i>
+                  <span>Authentication, security, and best practices</span>
+                </div>
+              </div>
+
+              <h4 style="margin-top: 2rem;">Requirements</h4>
+              <ul style="list-style: none; margin-top: 1rem; display: flex; flex-direction: column; gap: 0.75rem; padding-left: 0;">
+                <li style="display: flex; align-items: center; gap: 0.75rem;">
+                  <i class="fas fa-arrow-right" style="color: var(--clr-primary); font-size: 0.875rem;"></i>
+                  <span>No prior programming experience needed — we teach you from scratch</span>
+                </li>
+                <li style="display: flex; align-items: center; gap: 0.75rem;">
+                  <i class="fas fa-arrow-right" style="color: var(--clr-primary); font-size: 0.875rem;"></i>
+                  <span>A computer (Windows, Mac, or Linux) with internet access</span>
+                </li>
+                <li style="display: flex; align-items: center; gap: 0.75rem;">
+                  <i class="fas fa-arrow-right" style="color: var(--clr-primary); font-size: 0.875rem;"></i>
+                  <span>Dedication and willingness to learn and practice daily</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Curriculum Panel -->
+            <div id="curriculum" class="tabs__panel" role="tabpanel">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+                <h3 style="margin: 0;">Course Curriculum</h3>
+                <span class="badge badge--primary">48 Lessons · 42 Hours</span>
+              </div>
+
+              <div class="accordion" data-single-open="true">
+                <!-- Section 1 -->
+                <div class="accordion__item accordion__item--active">
+                  <div class="accordion__header" role="button" aria-expanded="true">
+                    <h4 class="accordion__title">HTML &amp; CSS Fundamentals</h4>
+                    <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                  </div>
+                  <div class="accordion__body" style="max-height: 600px;">
+                    <div class="accordion__content">
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Introduction to HTML</span>
+                        <span class="accordion__lesson-duration">12:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> HTML Elements &amp; Attributes</span>
+                        <span class="accordion__lesson-duration">18:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> CSS Selectors &amp; Properties</span>
+                        <span class="accordion__lesson-duration">22:10</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Box Model &amp; Layout</span>
+                        <span class="accordion__lesson-duration">16:20</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Flexbox Deep Dive</span>
+                        <span class="accordion__lesson-duration">24:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> CSS Grid Mastery</span>
+                        <span class="accordion__lesson-duration">28:15</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Responsive Design</span>
+                        <span class="accordion__lesson-duration">20:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Project: Portfolio Website</span>
+                        <span class="accordion__lesson-duration">45:00</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 2 -->
+                <div class="accordion__item">
+                  <div class="accordion__header" role="button" aria-expanded="false">
+                    <h4 class="accordion__title">JavaScript Essentials</h4>
+                    <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                  </div>
+                  <div class="accordion__body">
+                    <div class="accordion__content">
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Variables &amp; Data Types</span>
+                        <span class="accordion__lesson-duration">15:20</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Functions &amp; Scope</span>
+                        <span class="accordion__lesson-duration">18:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> DOM Manipulation</span>
+                        <span class="accordion__lesson-duration">22:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Events &amp; Event Handling</span>
+                        <span class="accordion__lesson-duration">16:10</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Async JavaScript &amp; Promises</span>
+                        <span class="accordion__lesson-duration">28:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> ES6+ Features</span>
+                        <span class="accordion__lesson-duration">24:15</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Error Handling &amp; Debugging</span>
+                        <span class="accordion__lesson-duration">14:20</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Working with APIs (Fetch &amp; REST)</span>
+                        <span class="accordion__lesson-duration">32:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Local Storage &amp; Session Storage</span>
+                        <span class="accordion__lesson-duration">16:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Project: Task Manager App</span>
+                        <span class="accordion__lesson-duration">55:00</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Project: Weather App</span>
+                        <span class="accordion__lesson-duration">40:00</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-check-double"></i> JavaScript Best Practices</span>
+                        <span class="accordion__lesson-duration">18:20</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 3 -->
+                <div class="accordion__item">
+                  <div class="accordion__header" role="button" aria-expanded="false">
+                    <h4 class="accordion__title">React Framework</h4>
+                    <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                  </div>
+                  <div class="accordion__body">
+                    <div class="accordion__content">
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> React Fundamentals &amp; JSX</span>
+                        <span class="accordion__lesson-duration">20:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Components &amp; Props</span>
+                        <span class="accordion__lesson-duration">18:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> State Management &amp; useState</span>
+                        <span class="accordion__lesson-duration">24:10</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Hooks Deep Dive (useEffect, useRef)</span>
+                        <span class="accordion__lesson-duration">28:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Routing with React Router</span>
+                        <span class="accordion__lesson-duration">22:15</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Context API &amp; Global State</span>
+                        <span class="accordion__lesson-duration">18:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Performance Optimization</span>
+                        <span class="accordion__lesson-duration">16:20</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Testing React Apps</span>
+                        <span class="accordion__lesson-duration">24:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Project: E-Commerce Frontend</span>
+                        <span class="accordion__lesson-duration">65:00</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-cloud-upload-alt"></i> Deployment to Vercel/Netlify</span>
+                        <span class="accordion__lesson-duration">14:20</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 4 -->
+                <div class="accordion__item">
+                  <div class="accordion__header" role="button" aria-expanded="false">
+                    <h4 class="accordion__title">Node.js &amp; Express</h4>
+                    <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                  </div>
+                  <div class="accordion__body">
+                    <div class="accordion__content">
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Node.js Basics &amp; Architecture</span>
+                        <span class="accordion__lesson-duration">18:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Express Framework Setup</span>
+                        <span class="accordion__lesson-duration">22:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Middleware &amp; Routing</span>
+                        <span class="accordion__lesson-duration">16:20</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> RESTful API Design</span>
+                        <span class="accordion__lesson-duration">28:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> File Upload &amp; Streaming</span>
+                        <span class="accordion__lesson-duration">20:15</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Error Handling &amp; Validation</span>
+                        <span class="accordion__lesson-duration">14:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Authentication with JWT &amp; Bcrypt</span>
+                        <span class="accordion__lesson-duration">32:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Project: Blog API Backend</span>
+                        <span class="accordion__lesson-duration">55:00</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 5 -->
+                <div class="accordion__item">
+                  <div class="accordion__header" role="button" aria-expanded="false">
+                    <h4 class="accordion__title">Database &amp; MongoDB</h4>
+                    <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                  </div>
+                  <div class="accordion__body">
+                    <div class="accordion__content">
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> MongoDB Fundamentals</span>
+                        <span class="accordion__lesson-duration">22:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> CRUD Operations</span>
+                        <span class="accordion__lesson-duration">18:45</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Mongoose ODM</span>
+                        <span class="accordion__lesson-duration">24:10</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Data Modeling &amp; Relationships</span>
+                        <span class="accordion__lesson-duration">20:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Aggregation Pipeline</span>
+                        <span class="accordion__lesson-duration">16:20</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Project: Full-Stack Social App</span>
+                        <span class="accordion__lesson-duration">65:00</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Section 6 -->
+                <div class="accordion__item">
+                  <div class="accordion__header" role="button" aria-expanded="false">
+                    <h4 class="accordion__title">Final Project &amp; Career Preparation</h4>
+                    <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                  </div>
+                  <div class="accordion__body">
+                    <div class="accordion__content">
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-play-circle"></i> Project Planning &amp; System Architecture</span>
+                        <span class="accordion__lesson-duration">18:30</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-laptop-code"></i> Frontend Architecture &amp; UI Development</span>
+                        <span class="accordion__lesson-duration">45:00</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-server"></i> Backend Integration &amp; Database Design</span>
+                        <span class="accordion__lesson-duration">45:00</span>
+                      </div>
+                      <div class="accordion__lesson">
+                        <span class="accordion__lesson-title"><i class="fas fa-briefcase"></i> Resume, Portfolio &amp; Technical Interview Prep</span>
+                        <span class="accordion__lesson-duration">30:00</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Instructor Panel -->
+            <div id="instructor" class="tabs__panel" role="tabpanel">
+              <div class="course-instructor">
+                <img src="https://i.pravatar.cc/200?img=1" alt="Sarah Johnson" class="course-instructor__avatar">
+                <div class="course-instructor__info">
+                  <h3 class="course-instructor__name">Sarah Johnson</h3>
+                  <span class="course-instructor__title">Senior Web Development Instructor &amp; Former Lead Engineer at Google</span>
+                  <div class="course-instructor__stats">
+                    <span><i class="fas fa-star" style="color: #fbbf24;"></i> 4.9 Instructor Rating</span>
+                    <span><i class="fas fa-users"></i> 45,000+ Students</span>
+                    <span><i class="fas fa-play-circle"></i> 15 Courses</span>
+                    <span><i class="fas fa-clock"></i> 380+ Hours</span>
+                  </div>
+                  <p class="course-instructor__bio">Sarah Johnson is a seasoned web developer with over 12 years of experience in the tech industry. She has worked at top-tier companies like Google and Microsoft, where she led frontend engineering teams on scalable cloud applications. Sarah is deeply passionate about empowering learners and has helped over 45,000 students worldwide transition into successful tech careers. Her teaching philosophy centers on practical, project-based learning that bridges the gap between theory and industry-grade engineering.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reviews Panel -->
+            <div id="reviews" class="tabs__panel" role="tabpanel">
+              <div class="rating-summary">
+                <div class="rating-summary__score">
+                  <h2 class="rating-summary__number">4.8</h2>
+                  <div class="rating-summary__stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <p class="rating-summary__total">(2,847 verified reviews)</p>
+                </div>
+                <div class="rating-summary__bars">
+                  <div class="rating-summary__bar-row">
+                    <span class="rating-summary__bar-label">5 stars</span>
+                    <div class="rating-summary__bar-track">
+                      <div class="rating-summary__bar-fill" style="width: 78%;"></div>
+                    </div>
+                    <span class="rating-summary__bar-count">78%</span>
+                  </div>
+                  <div class="rating-summary__bar-row">
+                    <span class="rating-summary__bar-label">4 stars</span>
+                    <div class="rating-summary__bar-track">
+                      <div class="rating-summary__bar-fill" style="width: 15%;"></div>
+                    </div>
+                    <span class="rating-summary__bar-count">15%</span>
+                  </div>
+                  <div class="rating-summary__bar-row">
+                    <span class="rating-summary__bar-label">3 stars</span>
+                    <div class="rating-summary__bar-track">
+                      <div class="rating-summary__bar-fill" style="width: 5%;"></div>
+                    </div>
+                    <span class="rating-summary__bar-count">5%</span>
+                  </div>
+                  <div class="rating-summary__bar-row">
+                    <span class="rating-summary__bar-label">2 stars</span>
+                    <div class="rating-summary__bar-track">
+                      <div class="rating-summary__bar-fill" style="width: 1%;"></div>
+                    </div>
+                    <span class="rating-summary__bar-count">1%</span>
+                  </div>
+                  <div class="rating-summary__bar-row">
+                    <span class="rating-summary__bar-label">1 star</span>
+                    <div class="rating-summary__bar-track">
+                      <div class="rating-summary__bar-fill" style="width: 1%;"></div>
+                    </div>
+                    <span class="rating-summary__bar-count">1%</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Review Cards -->
+              <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 1.5rem;">
+                <!-- Review 1 -->
+                <div style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                      <img src="https://i.pravatar.cc/100?img=32" alt="John Doe" style="width: 44px; height: 44px; border-radius: 50%;">
+                      <div>
+                        <h4 style="margin: 0; font-size: 1rem;">John Doe</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">2 weeks ago</span>
+                      </div>
+                    </div>
+                    <div style="color: #fbbf24;">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                  <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Absolutely incredible course! Sarah explains everything so clearly and the projects are really well designed. I went from knowing nothing about web development to building full-stack applications in just a few months. Landed my junior dev role right after finishing the final project!</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                      <img src="https://i.pravatar.cc/100?img=34" alt="Maria Garcia" style="width: 44px; height: 44px; border-radius: 50%;">
+                      <div>
+                        <h4 style="margin: 0; font-size: 1rem;">Maria Garcia</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">1 month ago</span>
+                      </div>
+                    </div>
+                    <div style="color: #fbbf24;">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                  <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">This is hands down the best web development course I have taken. The curriculum is comprehensive and up-to-date. The React and Node.js sections are particularly excellent, offering deep insights into state management and API authentication.</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                      <img src="https://i.pravatar.cc/100?img=36" alt="James Taylor" style="width: 44px; height: 44px; border-radius: 50%;">
+                      <div>
+                        <h4 style="margin: 0; font-size: 1rem;">James Taylor</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">1 month ago</span>
+                      </div>
+                    </div>
+                    <div style="color: #fbbf24;">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                  </div>
+                  <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Great course overall. The content is excellent and well-structured. I would have liked a bit more coverage on advanced DevOps and containerization (like Docker), but the full-stack fundamentals taught here are rock solid.</p>
+                </div>
+
+                <!-- Review 4 -->
+                <div style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                      <img src="https://i.pravatar.cc/100?img=38" alt="Sophia Lee" style="width: 44px; height: 44px; border-radius: 50%;">
+                      <div>
+                        <h4 style="margin: 0; font-size: 1rem;">Sophia Lee</h4>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">2 months ago</span>
+                      </div>
+                    </div>
+                    <div style="color: #fbbf24;">
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                  </div>
+                  <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Sarah is an amazing instructor. Her explanations are crystal clear and she makes complex topics feel approachable. The final project really tied everything together and gave me immense confidence during tech interviews. Highly recommend!</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="course-detail__sidebar">
+          <div class="course-sidebar-card">
+            <div class="course-sidebar-card__preview">
+              <img src="https://picsum.photos/seed/course1/800/450" alt="Complete Web Development Bootcamp Preview">
+              <div class="course-sidebar-card__play-btn" aria-label="Watch course preview">
+                <i class="fas fa-play"></i>
+              </div>
+            </div>
+            <div class="course-sidebar-card__body">
+              <div class="course-sidebar-card__price">
+                <span class="course-sidebar-card__current-price">$89.99</span>
+                <span class="course-sidebar-card__original-price">$199.99</span>
+                <span class="course-sidebar-card__discount">55% OFF</span>
+              </div>
+
+              <div class="course-sidebar-card__actions">
+                <button class="btn btn--primary btn--block" type="button"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                <button class="btn btn--outline btn--block" type="button"><i class="fas fa-bolt"></i> Buy Now</button>
+              </div>
+
+              <ul class="course-sidebar-card__features">
+                <li><i class="fas fa-layer-group"></i> <strong>Level:</strong> Beginner to Advanced</li>
+                <li><i class="fas fa-clock"></i> <strong>Duration:</strong> 42 Hours of Video</li>
+                <li><i class="fas fa-book-open"></i> <strong>Lessons:</strong> 48 Comprehensive Modules</li>
+                <li><i class="fas fa-globe"></i> <strong>Language:</strong> English (Subtitles included)</li>
+                <li><i class="fas fa-certificate"></i> <strong>Certificate:</strong> Recognized Certificate of Completion</li>
+                <li><i class="fas fa-infinity"></i> <strong>Access:</strong> Lifetime Access on Desktop &amp; Mobile</li>
+              </ul>
+
+              <div class="course-sidebar-card__share">
+                <span>Share:</span>
+                <a href="#" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Share on Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Share on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- RELATED COURSES -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <h3 class="section__title">Related Courses</h3>
+          <p class="section__subtitle">Expand your skillset with these top-rated courses handpicked for you</p>
+        </div>
+        <div class="grid grid--3">
+          
+          <!-- Related Course 1 -->
+          <div class="course-card reveal">
+            <div class="course-card__image-wrapper">
+              <img src="https://picsum.photos/seed/course2/600/400" alt="Advanced JavaScript Mastery" class="course-card__image">
+              <span class="course-card__badge--hot">Hot</span>
+            </div>
+            <div class="course-card__body">
+              <span class="course-card__category">Programming</span>
+              <h3 class="course-card__title">
+                <a href="course-details.html">Advanced JavaScript Mastery</a>
+              </h3>
+              <div class="course-card__meta">
+                <span class="course-card__meta-item"><i class="fas fa-users"></i> 12.8K Students</span>
+                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 38 Hours</span>
+              </div>
+              <div class="course-card__instructor">
+                <img src="https://i.pravatar.cc/100?img=3" alt="Michael Chen" class="course-card__instructor-avatar">
+                <span class="course-card__instructor-name">Michael Chen</span>
+              </div>
+              <div class="course-card__rating">
+                <div class="course-card__rating-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="course-card__rating-text">4.9</span>
+                <span class="course-card__rating-count">(12,800)</span>
+              </div>
+            </div>
+            <div class="course-card__footer">
+              <div>
+                <span class="course-card__price">$94.99</span>
+                <span class="course-card__price--original">$189.99</span>
+              </div>
+              <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+            </div>
+          </div>
+
+          <!-- Related Course 2 -->
+          <div class="course-card reveal reveal--delay-1">
+            <div class="course-card__image-wrapper">
+              <img src="https://picsum.photos/seed/course3/600/400" alt="UI/UX Design Fundamentals" class="course-card__image">
+              <span class="course-card__badge--new">New</span>
+            </div>
+            <div class="course-card__body">
+              <span class="course-card__category">Design</span>
+              <h3 class="course-card__title">
+                <a href="course-details.html">UI/UX Design Fundamentals</a>
+              </h3>
+              <div class="course-card__meta">
+                <span class="course-card__meta-item"><i class="fas fa-users"></i> 9.2K Students</span>
+                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 28 Hours</span>
+              </div>
+              <div class="course-card__instructor">
+                <img src="https://i.pravatar.cc/100?img=5" alt="Emily Rodriguez" class="course-card__instructor-avatar">
+                <span class="course-card__instructor-name">Emily Rodriguez</span>
+              </div>
+              <div class="course-card__rating">
+                <div class="course-card__rating-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="course-card__rating-text">4.7</span>
+                <span class="course-card__rating-count">(9,200)</span>
+              </div>
+            </div>
+            <div class="course-card__footer">
+              <div>
+                <span class="course-card__price">$79.99</span>
+                <span class="course-card__price--original">$149.99</span>
+              </div>
+              <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+            </div>
+          </div>
+
+          <!-- Related Course 3 -->
+          <div class="course-card reveal reveal--delay-2">
+            <div class="course-card__image-wrapper">
+              <img src="https://picsum.photos/seed/course6/600/400" alt="React &amp; Node.js Full-Stack" class="course-card__image">
+              <span class="course-card__badge--bestseller">Bestseller</span>
+            </div>
+            <div class="course-card__body">
+              <span class="course-card__category">Web Development</span>
+              <h3 class="course-card__title">
+                <a href="course-details.html">React &amp; Node.js Full-Stack</a>
+              </h3>
+              <div class="course-card__meta">
+                <span class="course-card__meta-item"><i class="fas fa-users"></i> 11.2K Students</span>
+                <span class="course-card__meta-item"><i class="fas fa-clock"></i> 52 Hours</span>
+              </div>
+              <div class="course-card__instructor">
+                <img src="https://i.pravatar.cc/100?img=11" alt="Alex Rivera" class="course-card__instructor-avatar">
+                <span class="course-card__instructor-name">Alex Rivera</span>
+              </div>
+              <div class="course-card__rating">
+                <div class="course-card__rating-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="course-card__rating-text">4.9</span>
+                <span class="course-card__rating-count">(11,200)</span>
+              </div>
+            </div>
+            <div class="course-card__footer">
+              <div>
+                <span class="course-card__price">$109.99</span>
+                <span class="course-card__price--original">$229.99</span>
+              </div>
+              <a href="course-details.html" class="btn btn--primary course-card__btn">Enroll Now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="newsletter">
+    <div class="newsletter__container container">
+      <h2 class="newsletter__title">Stay Updated with EduVerse</h2>
+      <p class="newsletter__text">Subscribe to our newsletter and get the latest courses, learning tips, and exclusive offers delivered directly to your inbox.</p>
+      <form class="newsletter__form">
+        <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email for newsletter">
+        <button type="submit" class="newsletter__btn">Subscribe <i class="fas fa-paper-plane"></i></button>
+      </form>
+      <p class="newsletter__note"><i class="fas fa-lock"></i> We respect your privacy. Unsubscribe at any time.</p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="footer__grid container">
+        <div class="footer__column">
+          <a href="index.html" class="footer__logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>EduVerse</span>
+          </a>
+          <p class="footer__about-text">Empowering learners worldwide with premium online courses taught by industry experts. Transform your career with EduVerse.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="about.html" class="footer__link">About Us</a></li>
+            <li><a href="courses.html" class="footer__link">Courses</a></li>
+            <li><a href="categories.html" class="footer__link">Categories</a></li>
+            <li><a href="blog.html" class="footer__link">Blog</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Categories</h3>
+          <ul class="footer__links">
+            <li><a href="courses.html" class="footer__link">Web Development</a></li>
+            <li><a href="courses.html" class="footer__link">Data Science</a></li>
+            <li><a href="courses.html" class="footer__link">Design</a></li>
+            <li><a href="courses.html" class="footer__link">Marketing</a></li>
+            <li><a href="courses.html" class="footer__link">Business</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Contact Us</h3>
+          <ul class="footer__links">
+            <li class="footer__contact-item"><i class="fas fa-map-marker-alt"></i> 123 Learning Street, San Francisco, CA 94105</li>
+            <li class="footer__contact-item"><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li class="footer__contact-item"><i class="fas fa-envelope"></i> hello@eduverse.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-container container">
+        <p class="footer__copyright">&copy; 2024 EduVerse. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__link">Privacy Policy</a>
+          <a href="#" class="footer__link">Terms of Service</a>
+          <a href="#" class="footer__link">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script src="js/app.js" defer></script>
+  <script src="js/components.js" defer></script>
+</body>
+</html>
